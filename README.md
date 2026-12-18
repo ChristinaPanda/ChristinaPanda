@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi everyone, I'm ChristinaPanda 🎨
 
-<!--
-**ChristinaPanda/ChristinaPanda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer. Lifelong learner.
 
-Here are some ideas to get you started:
+### On my radar
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- type systems
+- APIs
+
+### About me
+
+- 🔭 Currently building a tiny web service
+- ⚡ Into meditation
+
+### Off-screen
+
+- Never far from violin
+- Trying to keep the plants alive
